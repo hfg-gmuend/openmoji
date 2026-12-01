@@ -10,8 +10,8 @@
     <rect x="36" y="17" rx="1" ry="2" width="19" height="38" fill="#ea5a47" stroke-width="0.7071"/>
     <rect x="17" y="17" rx="1" ry="2" width="19" height="38" fill="#186648" stroke-width="0.7071"/>
     <rect x="30" y="17" rx="0.6316" ry="2" width="12" height="38" fill="#fff" stroke-width="0.7947"/>
-    <path fill="#fff" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" d="m52 24h-8z"/>
-    <path fill="#fff" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" d="m48 28v-8z"/>
+    <path fill="#fff" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m48 19v10z"/>
+    <path fill="#fff" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m53 24h-10z"/>
   </g>
   <g id="line" stroke-width="2">
     <rect x="17" y="17" width="38" height="38" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
