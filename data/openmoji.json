@@ -75735,6 +75735,23 @@
     "order": ""
   },
   {
+    "emoji": "🏴󠁣󠁨󠁢󠁥󠁿",
+    "hexcode": "1F3F4-E0063-E0068-E0062-E0065-E007F",
+    "group": "extras-unicode",
+    "subgroups": "subdivision-flag",
+    "annotation": "bern flag",
+    "tags": "",
+    "openmoji_tags": "swiss, canton, bern, flag",
+    "openmoji_author": "Xavier Stouder",
+    "openmoji_date": "2026-12-01",
+    "skintone": "",
+    "skintone_combination": "",
+    "skintone_base_emoji": "",
+    "skintone_base_hexcode": "",
+    "unicode": "?",
+    "order": ""
+  },
+  {
     "emoji": "🏴󠁣󠁨󠁢󠁬󠁿",
     "hexcode": "1F3F4-E0063-E0068-E0062-E006C-E007F",
     "group": "extras-unicode",
