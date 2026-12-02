@@ -1,0 +1,20 @@
+<svg id="emoji" viewBox="0 0 72 72" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <g id="grid">
+    <path fill="#b3b3b3" d="m68 4v64h-64v-64h64m4-4h-72v72h72z"/>
+    <path fill="none" stroke="#00a5ff" stroke-miterlimit="10" stroke-width="0.1" d="m12.923 10.958h46.154a1.9231 1.9231 0 0 1 1.9231 1.9231v46.154a1.9231 1.9231 0 0 1-1.9231 1.9231h-46.154a1.9231 1.9231 0 0 1-1.9231-1.9231v-46.154a1.923 1.923 0 0 1 1.923-1.923z"/>
+    <rect x="16" y="4" rx="2.2537" ry="2.2537" width="40" height="64" fill="none" stroke="#00a5ff" stroke-miterlimit="10" stroke-width="0.1"/>
+    <rect x="16" y="4" rx="2.2537" ry="2.2537" width="40" height="64" transform="rotate(90,36,36)" fill="none" stroke="#00a5ff" stroke-miterlimit="10" stroke-width="0.1"/>
+    <circle cx="36" cy="36" r="29" fill="none" stroke="#00a5ff" stroke-miterlimit="10" stroke-width="0.1"/>
+  </g>
+  <g id="color">
+    <rect x="17" y="17" rx="2" ry="2" width="38" height="38" fill="#fcea2b"/>
+    <path stroke="#000" stroke-linecap="round" stroke-linejoin="round" d="m22.463 18.521c1.8554 5.2295 3.5982 8.7003 5.2266 10.412-4.0177-1.6806-5.9993-0.04251-6.2969 1.2109 1.5076 2.6723 3.5822 3.5857 6.2246 2.7402 0.61576 3.9895 2.1438 7.6273 4.5312 10.854-3.3845 0.95575-1.3848 3.7237 1 5.1562h5.7031c2.3848-1.4326 4.3845-4.2005 1-5.1562 2.3874-3.2263 3.9155-6.864 4.5312-10.854 2.6424 0.84546 4.717-0.06796 6.2246-2.7402-0.29754-1.2534-2.2791-2.8916-6.2969-1.2109 1.6284-1.7118 3.3712-5.1826 5.2266-10.412-2.1616 0.76234-4.1534 3.1131-5.9746 7.0527-3.332-3.4392-11.793-3.4391-15.125 0-1.8212-3.9396-3.813-6.2904-5.9746-7.0527z"/>
+    <path fill="none" stroke="#ea5a47" stroke-linecap="round" stroke-linejoin="round" d="m39.469 45.63a4.6139 4.6139 0 0 1-0.29121 6.3875 4.6139 4.6139 0 0 1-6.3941-0.03744 4.6139 4.6139 0 0 1-0.21638-6.3905"/>
+    <path fill="#ea5a47" stroke="#ea5a47" stroke-linecap="round" stroke-linejoin="round" d="m34.919 48.548c0.046 3.5792 2.0319 3.4739 2.1213 0z"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" d="m32.97 33.196a1.8327 1.8327 0 0 1-1.5973 0.91634 1.8327 1.8327 0 0 1-1.5871-0.9339 1.8327 1.8327 0 0 1 0.02538-1.8413l1.5718 0.94249z"/>
+    <path transform="scale(-1,1)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" d="m-38.989 33.196a1.8327 1.8327 0 0 1-1.5973 0.91634 1.8327 1.8327 0 0 1-1.5871-0.9339 1.8327 1.8327 0 0 1 0.02538-1.8413l1.5718 0.94249z"/>
+  </g>
+  <g id="line" stroke-width="2">
+    <rect x="17" y="17" width="38" height="38" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg id="emoji" viewBox="0 0 72 72" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <g id="grid">
+    <path fill="#b3b3b3" d="M68,4V68H4V4H68m4-4H0V72H72V0Z"/>
+    <path fill="none" stroke="#00a5ff" stroke-miterlimit="10" stroke-width="0.1" d="m12.923 10.958h46.154a1.9231 1.9231 0 0 1 1.9231 1.9231v46.154a1.9231 1.9231 0 0 1-1.9231 1.9231h-46.154a1.9231 1.9231 0 0 1-1.9231-1.9231v-46.154a1.923 1.923 0 0 1 1.923-1.923z"/>
+    <rect x="16" y="4" rx="2.2537" ry="2.2537" width="40" height="64" fill="none" stroke="#00a5ff" stroke-miterlimit="10" stroke-width="0.1"/>
+    <rect x="16" y="4" rx="2.2537" ry="2.2537" width="40" height="64" transform="translate(72) rotate(90)" fill="none" stroke="#00a5ff" stroke-miterlimit="10" stroke-width="0.1"/>
+    <circle cx="36" cy="36" r="29" fill="none" stroke="#00a5ff" stroke-miterlimit="10" stroke-width="0.1"/>
+  </g>
+  <g id="color">
+    <rect x="17" y="17" width="38" height="38" fill="#fcea2b"/>
+    <path transform="matrix(.56601 -.78439 .78439 .56601 -7.7572 38.151)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="1.5356" d="m31.332 18.171 1.8737 4.1478"/>
+    <path transform="matrix(.56601 -.78439 .78439 .56601 -7.7572 38.151)" fill-rule="evenodd" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5356" d="m38.53 39.769c1.2311 5.062-4.3862 10.305-7.8074 12.465-3.7716 2.3808-3.6016 2.0414-5.1505 2.5872-4.4111 0.17338-5.1882-1.0381-5.923-3.1319l2.8204-1.6983c0.25472 2.0171 1.5313 4.5186 3.9094 1.4483 2.0332-2.6252 4.1552-7.2966 4.1131-7.9414-11.495 3.2679-10.995-4.4729-10.995-4.4729l3.0667-0.06916s-0.66031 7.3 6.8412-0.25353c-1.2747-1.0395-0.01149-3.838-0.01349-5.3536-3.8567-0.0099-11.65 1.6577-10.956-5.068l2.847 0.49433c0.22006 2.2898 3.6551 3.728 7.0473 1.7377-7.5154-8.4647-8.0901-7.3863-4.2297-12.291l1.9844 1.9786c-3.9244 1.5894 0.40569 4.8912 4.0104 5.8919l3.1103-3.7732c2.7382-2.9101-1.4315-4.9044 1.5689-6.8116l0.46533 2.8229c3.6626 0.6013 3.1852 4.0562 4.3141 5.4624-2.5792-0.29841-2.8087 1.4396-3.636 3.2878 1.058 4.6646 2.6127 12.688 2.6127 12.688z" clip-rule="evenodd"/>
+    <path fill="#ea5a47" stroke="#ea5a47" stroke-linecap="round" stroke-linejoin="round" d="m17 55h25.487l-25.487-17.508z"/>
+    <path fill="#ea5a47" stroke="#ea5a47" stroke-linecap="round" stroke-linejoin="round" d="m55 17h-21.654l21.654 14.879z"/>
+  </g>
+  <g id="line">
+    <rect x="17" y="17" width="38" height="38" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  </g>
+</svg>
