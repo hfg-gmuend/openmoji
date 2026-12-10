@@ -31,6 +31,7 @@ New:
   + flag of Madeira by @nataliakeniganti #685
   + add guinea pig by @lbenedix #689
   + flag of Provence by @lingua-nostra #691
+  + flag of Sardinia by @asereze #695
 
 Improvements:
   * Update blue color of Ukrainian flag by @asilichenko #653
