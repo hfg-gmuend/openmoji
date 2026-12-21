@@ -1,0 +1,22 @@
+<svg id="emoji" viewBox="0 0 72 72" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <g id="grid">
+    <path fill="#b3b3b3" d="M68,4V68H4V4H68m4-4H0V72H72V0Z"/>
+    <path fill="none" stroke="#00a5ff" stroke-miterlimit="10" stroke-width="0.1" d="m12.923 10.958h46.154a1.9231 1.9231 0 0 1 1.9231 1.9231v46.154a1.9231 1.9231 0 0 1-1.9231 1.9231h-46.154a1.9231 1.9231 0 0 1-1.9231-1.9231v-46.154a1.923 1.923 0 0 1 1.923-1.923z"/>
+    <rect x="16" y="4" rx="2.2537" ry="2.2537" width="40" height="64" fill="none" stroke="#00a5ff" stroke-miterlimit="10" stroke-width="0.1"/>
+    <rect x="16" y="4" rx="2.2537" ry="2.2537" width="40" height="64" transform="translate(72) rotate(90)" fill="none" stroke="#00a5ff" stroke-miterlimit="10" stroke-width="0.1"/>
+    <circle cx="36" cy="36" r="29" fill="none" stroke="#00a5ff" stroke-miterlimit="10" stroke-width="0.1"/>
+  </g>
+  <g id="color">
+    <rect x="17" y="17" width="38" height="38" fill="#fff"/>
+    <rect x="17" y="17" width="38" height="19" fill="#ea5a47"/>
+    <path fill="none" stroke="#fff" stroke-linejoin="bevel" stroke-width="3" d="m36.45 20.457v15.543z" paint-order="normal"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="m36.45 19.967v4.2284z" paint-order="normal"/>
+    <path fill="none" stroke="#ea5a47" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="5" d="m36.45 36v4.6248z" paint-order="normal"/>
+    <path fill="none" stroke="#ea5a47" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" d="m36.45 39.279v2.0653z" paint-order="normal"/>
+    <path fill="none" stroke="#ea5a47" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m34.493 41.344c-3.1157-2.0584-5.746-1.2694-7.0868 1.3703-1.2827 3.6857 1.9362 6.0909 5.9119 3.4845-2.908 5.5596 1.1451 6.8072 3.1321 6.6949 1.987 0.11229 6.0401-1.1353 3.1321-6.6949 3.9757 2.6064 7.1947 0.20122 5.9119-3.4845-1.3409-2.6397-3.9712-3.4288-7.0868-1.3703" paint-order="normal"/>
+    <rect x="29.359" y="20.981" ry="0.1214" width="6.0772" height="9.9558" fill="#fff" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2134" paint-order="normal"/>
+  </g>
+  <g id="line">
+    <rect x="17" y="17" width="38" height="38" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  </g>
+</svg>
